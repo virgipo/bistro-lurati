@@ -498,3 +498,12 @@ p { margin: 0 0 1.1em; }
 .mail-inline { text-decoration: none; border-bottom: 1px solid rgba(201,164,111,.5); word-break: break-all; }
 .mail-inline:hover { color: #fff; border-color: var(--bronze-2); }
 .facts .ig-inline { margin-top: 6px; }
+
+/* ---------- Menù del momento ---------- */
+.menuband { background: var(--navy); color: var(--cream); padding: clamp(70px, 9vw, 110px) 0; }
+.menuband__inner { max-width: 720px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.menuband h2 { color: var(--cream); margin-bottom: 20px; }
+.menuband .lead { color: rgba(241,232,216,.82); margin-bottom: 30px; }
+.menuband__btn { gap: 12px; }
+.menuband__btn svg { width: 18px; height: 18px; }
+@media (max-width: 600px) { .menuband__btn { letter-spacing: .14em; padding-left: 18px; padding-right: 18px; } }
