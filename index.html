@@ -317,12 +317,12 @@
     </div>
     <div class="contact__map reveal">
       <div class="map">
-        <div class="map__fallback" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+        <div class="map__fallback">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
           <span>Via Giuseppe Garibaldi 10<br>22018 Porlezza (CO)</span>
+          <button type="button" class="map__load" data-map-src="https://maps.google.com/maps?q=Via%20Giuseppe%20Garibaldi%2010%2C%2022018%20Porlezza%20CO%2C%20Italia&amp;t=m&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" data-en="Show the map" data-de="Karte anzeigen">Mostra la mappa</button>
+          <small class="map__note" data-en="The map is provided by Google." data-de="Die Karte wird von Google bereitgestellt.">La mappa è fornita da Google.</small>
         </div>
-        <iframe title="Mappa: Bistró Lurati, Via Garibaldi 10, Porlezza" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://maps.google.com/maps?q=Via%20Giuseppe%20Garibaldi%2010%2C%2022018%20Porlezza%20CO%2C%20Italia&t=m&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen></iframe>
       </div>
       <a class="link-arrow link-arrow--light" href="https://www.google.com/maps/search/?api=1&query=Bistro+Lurati+Via+Garibaldi+10+Porlezza" target="_blank" rel="noopener" data-en="Get directions" data-de="Route planen">Indicazioni stradali</a>
     </div>
@@ -374,6 +374,28 @@
   </div>
 </section>
 
+<!-- ============ NEWSLETTER ============ -->
+<!-- Quando l'account Brevo è pronto: incollare in data-endpoint l'URL "action" del modulo Brevo (…sibforms.com/serve/…) -->
+<section class="newsletter" id="newsletter">
+  <div class="wrap newsletter__inner reveal">
+    <svg class="orn orn--small orn--bronze" aria-hidden="true"><use href="#orn"/></svg>
+    <h2 data-en="Stay in touch" data-de="Bleiben Sie in Kontakt">Restiamo in contatto</h2>
+    <p class="newsletter__lead" data-en="Leave us your email: we will write to you only now and then, for seasonal menus, special evenings and holiday wishes." data-de="Hinterlassen Sie uns Ihre E-Mail: Wir schreiben Ihnen nur ab und zu, zu saisonalen Menüs, besonderen Abenden und Festtagsgrüßen.">Lasciaci la tua email: ti scriveremo solo ogni tanto, per i menù di stagione, le serate speciali e gli auguri delle feste.</p>
+    <form class="nl-form" data-endpoint="" novalidate>
+      <div class="nl-form__row">
+        <label class="sr-only" for="nl-email" data-en="Your email" data-de="Ihre E-Mail">La tua email</label>
+        <input id="nl-email" name="EMAIL" type="email" autocomplete="email" required placeholder="nome@email.it">
+        <button type="submit" class="btn" data-en="Sign up" data-de="Anmelden">Iscriviti</button>
+      </div>
+      <label class="nl-form__consent">
+        <input type="checkbox" name="OPT_IN" value="1" required>
+        <span data-en="I agree to receive news from Bistró Lurati by email and I have read the &lt;a href=&quot;privacy.html&quot;&gt;privacy policy&lt;/a&gt;. I can unsubscribe at any time." data-de="Ich möchte Neuigkeiten von Bistró Lurati per E-Mail erhalten und habe die &lt;a href=&quot;privacy.html&quot;&gt;Datenschutzerklärung&lt;/a&gt; gelesen. Ich kann mich jederzeit abmelden.">Acconsento a ricevere novità dal Bistró Lurati via email e ho letto l’<a href="privacy.html">informativa privacy</a>. Posso cancellarmi in qualsiasi momento.</span>
+      </label>
+      <p class="nl-form__msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
 </main>
 
 <footer class="footer">
@@ -385,7 +407,7 @@
         <span class="wordmark__tag" data-en="Butchers since 1927" data-de="Metzger seit 1927">Macellai dal 1927</span>
       </span>
     </div>
-    <p class="footer__small">Via Giuseppe Garibaldi 10 · 22018 Porlezza (CO) · +39 347 110 7745 · <a href="mailto:bistrolurati@outlook.it">bistrolurati@outlook.it</a><br>© <span id="year">2026</span> Bistró Lurati · <a href="#top" data-en="Back to top" data-de="Nach oben">Torna su</a></p>
+    <p class="footer__small">Via Giuseppe Garibaldi 10 · 22018 Porlezza (CO) · +39 347 110 7745 · <a href="mailto:bistrolurati@outlook.it">bistrolurati@outlook.it</a><br>© <span id="year">2026</span> Bistró Lurati · <a href="privacy.html" data-en="Privacy" data-de="Datenschutz">Privacy</a> · <a href="#top" data-en="Back to top" data-de="Nach oben">Torna su</a></p>
   </div>
 </footer>
 

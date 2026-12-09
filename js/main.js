@@ -111,3 +111,41 @@ document.querySelectorAll('a[href="#top"]').forEach(a => a.addEventListener('cli
   window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   history.replaceState(null, '', location.pathname + location.search);
 }));
+
+/* ---- Newsletter (Brevo) ---- */
+(() => {
+  const form = document.querySelector('.nl-form');
+  if (!form) return;
+  const msg = form.querySelector('.nl-form__msg');
+  const T = {
+    it: { email: 'Inserisci un indirizzo email valido.', consent: 'Per iscriverti serve il consenso.', ok: 'Grazie! Controlla la tua casella: ti abbiamo inviato un’email per confermare l’iscrizione.', err: 'Qualcosa non ha funzionato, riprova tra poco.', off: 'Le iscrizioni apriranno a breve.' },
+    en: { email: 'Please enter a valid email address.', consent: 'Your consent is required to sign up.', ok: 'Thank you! Check your inbox: we sent you an email to confirm your subscription.', err: 'Something went wrong, please try again shortly.', off: 'Sign-ups will open soon.' },
+    de: { email: 'Bitte geben Sie eine gültige E-Mail-Adresse ein.', consent: 'Für die Anmeldung ist Ihre Zustimmung erforderlich.', ok: 'Danke! Bitte prüfen Sie Ihr Postfach: Wir haben Ihnen eine E-Mail zur Bestätigung geschickt.', err: 'Etwas hat nicht funktioniert, bitte versuchen Sie es gleich noch einmal.', off: 'Die Anmeldung ist bald möglich.' }
+  };
+  const t = k => (T[document.documentElement.lang] || T.it)[k];
+  const say = (k, bad) => { msg.textContent = t(k); msg.classList.toggle('is-error', !!bad); };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = form.EMAIL.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say('email', true);
+    if (!form.OPT_IN.checked) return say('consent', true);
+    const endpoint = form.dataset.endpoint;
+    if (!endpoint) return say('off', false);
+    const data = new FormData(form);
+    data.append('email_address_check', '');
+    data.append('locale', document.documentElement.lang || 'it');
+    try {
+      await fetch(endpoint, { method: 'POST', body: data, mode: 'no-cors' });
+      form.reset(); say('ok', false);
+    } catch (err) { say('err', true); }
+  });
+})();
+
+/* ---- Mappa Google caricata solo su richiesta ---- */
+document.querySelectorAll('.map__load').forEach(btn => btn.addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.title = 'Mappa: Bistró Lurati, Via Garibaldi 10, Porlezza';
+  f.src = btn.dataset.mapSrc; f.allowFullscreen = true;
+  f.referrerPolicy = 'no-referrer-when-downgrade';
+  btn.closest('.map').appendChild(f);
+}));
