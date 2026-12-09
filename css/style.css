@@ -507,23 +507,3 @@ p { margin: 0 0 1.1em; }
 .menuband__btn { gap: 12px; }
 .menuband__btn svg { width: 18px; height: 18px; }
 @media (max-width: 600px) { .menuband__btn { letter-spacing: .14em; padding-left: 18px; padding-right: 18px; } }
-
-/* ---------- Newsletter ---------- */
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
-.newsletter { background: var(--cream); padding: clamp(70px, 9vw, 110px) 0; border-top: 1px solid var(--sand); }
-.newsletter__inner { max-width: 680px; text-align: center; display: flex; flex-direction: column; align-items: center; }
-.newsletter h2 { margin-bottom: 18px; }
-.newsletter__lead { color: var(--muted); margin-bottom: 30px; }
-.nl-form { width: 100%; }
-.nl-form__row { display: flex; gap: 10px; }
-.nl-form input[type=email] { flex: 1; min-width: 0; padding: 15px 18px; font: inherit; font-size: 1rem; color: var(--text); background: #fff; border: 1px solid var(--line); border-radius: 0; }
-.nl-form input[type=email]:focus { outline: 2px solid var(--bronze-2); outline-offset: 0; border-color: var(--bronze-2); }
-.nl-form__consent { display: flex; gap: 10px; align-items: flex-start; text-align: left; font-size: .86rem; color: var(--muted); margin-top: 16px; cursor: pointer; }
-.nl-form__consent input { margin-top: 4px; accent-color: var(--navy); width: 16px; height: 16px; flex: none; }
-.nl-form__consent a { color: var(--navy); }
-.nl-form__msg { min-height: 1.4em; margin: 14px 0 0; font-size: .92rem; color: var(--navy); }
-.nl-form__msg.is-error { color: #a33a2a; }
-@media (max-width: 600px) { .nl-form__row { flex-direction: column; } .nl-form__row .btn { width: 100%; } }
-.map__load { margin-top: 6px; background: transparent; color: var(--cream); border: 1px solid rgba(241,232,216,.45); padding: 10px 20px; font-family: var(--brand); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; cursor: pointer; transition: all .3s var(--ease); }
-.map__load:hover { background: var(--cream); color: var(--navy); }
-.map__note { font-size: .72rem; color: rgba(241,232,216,.5); }
