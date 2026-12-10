@@ -507,3 +507,5 @@ p { margin: 0 0 1.1em; }
 .menuband__btn { gap: 12px; }
 .menuband__btn svg { width: 18px; height: 18px; }
 @media (max-width: 600px) { .menuband__btn { letter-spacing: .14em; padding-left: 18px; padding-right: 18px; } }
+.menuband__actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+@media (max-width: 600px) { .menuband__actions { flex-direction: column; width: 100%; } .menuband__actions .btn { width: 100%; } }
