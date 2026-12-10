@@ -111,3 +111,12 @@ document.querySelectorAll('a[href="#top"]').forEach(a => a.addEventListener('cli
   window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   history.replaceState(null, '', location.pathname + location.search);
 }));
+
+/* ---- Mappa Google caricata solo su richiesta ---- */
+document.querySelectorAll('.map__load').forEach(btn => btn.addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.title = 'Mappa: Bistró Lurati, Via Garibaldi 10, Porlezza';
+  f.src = btn.dataset.mapSrc; f.allowFullscreen = true;
+  f.referrerPolicy = 'no-referrer-when-downgrade';
+  btn.closest('.map').appendChild(f);
+}));

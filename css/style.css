@@ -510,3 +510,6 @@ p { margin: 0 0 1.1em; }
 .menuband__actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
 @media (max-width: 600px) { .menuband__actions { flex-direction: column; width: 100%; } .menuband__actions .btn { width: 100%; } }
 @media (max-width: 900px) { .footer { padding-bottom: 110px; } }
+.map__load { margin-top: 6px; background: transparent; color: var(--cream); border: 1px solid rgba(241,232,216,.45); padding: 10px 20px; font-family: var(--brand); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; cursor: pointer; transition: all .3s var(--ease); }
+.map__load:hover { background: var(--cream); color: var(--navy); }
+.map__note { font-size: .72rem; color: rgba(241,232,216,.5); padding: 0 20px; }
