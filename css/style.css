@@ -509,3 +509,4 @@ p { margin: 0 0 1.1em; }
 @media (max-width: 600px) { .menuband__btn { letter-spacing: .14em; padding-left: 18px; padding-right: 18px; } }
 .menuband__actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
 @media (max-width: 600px) { .menuband__actions { flex-direction: column; width: 100%; } .menuband__actions .btn { width: 100%; } }
+@media (max-width: 900px) { .footer { padding-bottom: 110px; } }
