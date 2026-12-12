@@ -11,11 +11,11 @@
       desc: $('meta[name="description"]').getAttribute('content')
     },
     en: {
-      title: 'Bistró Lurati · Porlezza — Butchers since 1927',
+      title: 'Bistró Lurati · Restaurant in Porlezza — Butchers since 1927',
       desc: 'Bistró Lurati, in the heart of Porlezza on Lake Lugano: a family-run bistro by a family of butchers since 1927. Selected meat, homemade pasta, seasonal dishes and private events.'
     },
     de: {
-      title: 'Bistró Lurati · Porlezza — Metzger seit 1927',
+      title: 'Bistró Lurati · Restaurant in Porlezza — Metzger seit 1927',
       desc: 'Bistró Lurati im Herzen von Porlezza am Luganersee: ein Familienbistro einer Metzgerfamilie seit 1927. Ausgewähltes Fleisch, hausgemachte Pasta, saisonale Gerichte und private Events.'
     }
   };

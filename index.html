@@ -3,20 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bistró Lurati · Porlezza — Macellai dal 1927</title>
-  <meta name="description" content="Bistró Lurati, nel cuore di Porlezza: un luogo dove la tradizione incontra il gusto. Carne selezionata da una famiglia di macellai dal 1927, pasta artigianale, piatti di stagione ed eventi privati.">
+  <title>Bistró Lurati · Ristorante a Porlezza — Macellai dal 1927</title>
+  <meta name="description" content="Ristorante nel centro di Porlezza, sul Lago di Lugano. Carne scelta da una famiglia di macellai dal 1927, pasta fatta in casa, piatti di stagione ed eventi privati.">
   <meta name="theme-color" content="#0e1a33">
   <link rel="canonical" href="https://bistrolurati.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <meta property="og:type" content="restaurant">
-  <meta property="og:title" content="Bistró Lurati · Porlezza — Macellai dal 1927">
+  <meta property="og:title" content="Bistró Lurati · Ristorante a Porlezza — Macellai dal 1927">
+  <meta property="og:site_name" content="Bistró Lurati">
   <meta property="og:description" content="Nel cuore di Porlezza, un luogo dove la tradizione incontra il gusto. Per gli amanti della carne e non solo.">
   <meta property="og:image" content="https://bistrolurati.com/assets/img/hero.jpg">
+  <meta property="og:image:width" content="1290">
+  <meta property="og:image:height" content="1412">
+  <meta property="og:image:alt" content="Un tavolo apparecchiato al Bistró Lurati di Porlezza">
   <meta property="og:url" content="https://bistrolurati.com/">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="it_IT">
-  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="de_DE">
+  <link rel="preload" as="image" href="assets/img/hero.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero.webp 1290w" imagesizes="(max-width: 900px) 100vw, 50vw" fetchpriority="high">
   <link rel="stylesheet" href="css/style.css">
 
   <script type="application/ld+json">
@@ -29,6 +35,7 @@
     "image": "https://bistrolurati.com/assets/img/hero.jpg",
     "url": "https://bistrolurati.com/",
     "servesCuisine": ["Italiana", "Carne", "Cucina stagionale"],
+    "areaServed": "Lago di Lugano",
     "telephone": "+39 347 110 7745",
     "email": "bistrolurati@outlook.it",
     "founder": { "@type": "Person", "name": "Stefano Lurati" },
@@ -42,7 +49,8 @@
       "addressRegion": "CO",
       "addressCountry": "IT"
     },
-    "acceptsReservations": "True",
+    "acceptsReservations": "https://www.google.com/maps/reserve/v/dine/c/RQs4pSiPpxg?source=pa",
+    "hasMenu": "https://bistrolurati.com/assets/menu/menu-bistro-lurati.pdf",
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Thursday","Friday","Saturday","Sunday"], "opens": "12:00", "closes": "14:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Thursday","Friday","Saturday","Sunday"], "opens": "19:00", "closes": "22:00" }
@@ -133,7 +141,7 @@
     </div>
   </div>
   <div class="hero__photo">
-    <img src="assets/img/hero.jpg" alt="Un tavolo apparecchiato in sala: un piatto della casa, grissini, candele e il muro in pietra" fetchpriority="high">
+    <img src="assets/img/hero.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero.webp 1290w" sizes="(max-width: 900px) 100vw, 50vw" alt="Un tavolo apparecchiato in sala: un piatto della casa, grissini, candele e il muro in pietra" fetchpriority="high">
   </div>
 </section>
 
@@ -149,7 +157,7 @@
 
     <div class="story__grid">
       <figure class="story__portrait reveal">
-        <img src="assets/img/stefano.jpg" alt="Stefano Lurati sulla porta del Bistró" loading="lazy">
+        <img src="assets/img/stefano.webp" alt="Stefano Lurati sulla porta del Bistró" loading="lazy">
         <figcaption>Stefano Lurati</figcaption>
       </figure>
       <div class="story__text reveal">
@@ -176,42 +184,42 @@
 
     <div class="plates__grid">
       <figure class="plate plate--wide reveal">
-        <div class="plate__img"><img src="assets/img/fassona-piselli.jpg" alt="Battuta di Fassona Piemontese con piselli novelli e mandorle" loading="lazy"></div>
+        <div class="plate__img"><img src="assets/img/fassona-piselli.webp" srcset="assets/img/fassona-piselli-800.webp 800w, assets/img/fassona-piselli.webp 1225w" sizes="(max-width: 900px) 100vw, 50vw" alt="Battuta di Fassona Piemontese con piselli novelli e mandorle" loading="lazy"></div>
         <figcaption>
           <h3 data-en="Hand-cut Piedmontese Fassona tartare" data-de="Tatar vom piemontesischen Fassona-Rind">Battuta di Fassona Piemontese</h3>
           <p data-en="Velvety spring pea cream, light Semüdin fondue, toasted salted almonds." data-de="Samtige Creme aus jungen Erbsen, leichte Semüdin-Fondue, geröstete gesalzene Mandeln.">Crema vellutata di piselli novelli, fonduta leggera di Semüdin, mandorle salate tostate.</p>
         </figcaption>
       </figure>
       <figure class="plate reveal">
-        <div class="plate__img"><img src="assets/img/ravioli-radicchio.jpg" alt="Ravioli al radicchio tardivo con crema di Parmigiano e nocciole" loading="lazy"></div>
+        <div class="plate__img"><img src="assets/img/ravioli-radicchio.webp" srcset="assets/img/ravioli-radicchio-800.webp 800w, assets/img/ravioli-radicchio.webp 1290w" sizes="(max-width: 900px) 100vw, 50vw" alt="Ravioli al radicchio tardivo con crema di Parmigiano e nocciole" loading="lazy"></div>
         <figcaption>
           <h3 data-en="Late radicchio ravioli" data-de="Ravioli mit spätem Radicchio">Ravioli al radicchio tardivo</h3>
           <p data-en="The bitterness of late radicchio meets the sweetness of Parmigiano. Zincarlin brings character, toasted hazelnuts add crunch." data-de="Die Bitterkeit des späten Radicchio trifft auf die Süße des Parmigiano. Der Zincarlin bringt Charakter, die gerösteten Haselnüsse Knusprigkeit.">L’amaro del radicchio tardivo incontra la dolcezza del Parmigiano. Lo Zincarlin porta carattere, le nocciole tostate croccantezza.</p>
         </figcaption>
       </figure>
       <figure class="plate reveal">
-        <div class="plate__img"><img src="assets/img/spaghetti-broccoli.jpg" alt="Spaghetti artigianali con crema di broccoli, salsiccia e cialde di Parmigiano" loading="lazy"></div>
+        <div class="plate__img"><img src="assets/img/spaghetti-broccoli.webp" srcset="assets/img/spaghetti-broccoli-800.webp 800w, assets/img/spaghetti-broccoli.webp 1290w" sizes="(max-width: 900px) 100vw, 50vw" alt="Spaghetti artigianali con crema di broccoli, salsiccia e cialde di Parmigiano" loading="lazy"></div>
         <figcaption>
           <h3 data-en="Artisan spaghetti" data-de="Hausgemachte Spaghetti">Spaghetti artigianali</h3>
           <p data-en="A harmony of textures and aromas: silky broccoli cream, seared sausage and Parmigiano crisps for a touch of character." data-de="Ein Zusammenspiel von Texturen und Aromen: seidige Brokkolicreme, angebratene Salsiccia und Parmigiano-Chips für einen Hauch Charakter.">Un’armonia di consistenze e profumi: crema di broccoli dalla texture setosa, salsiccia scottata e cialde di Parmigiano per un tocco di carattere.</p>
         </figcaption>
       </figure>
       <figure class="plate reveal">
-        <div class="plate__img"><img src="assets/img/tartare.jpg" alt="Battuta di Fassona al coltello con zucca e porcini" loading="lazy"></div>
+        <div class="plate__img"><img src="assets/img/tartare.webp" srcset="assets/img/tartare-800.webp 800w, assets/img/tartare.webp 1290w" sizes="(max-width: 900px) 100vw, 50vw" alt="Battuta di Fassona al coltello con zucca e porcini" loading="lazy"></div>
         <figcaption>
           <h3 data-en="Knife-cut Piedmontese Fassona" data-de="Mit dem Messer geschnittenes Fassona-Tatar">Battuta di Fassona Piemontese al coltello</h3>
           <p data-en="Soft pumpkin mousse and porcini crumble." data-de="Kürbismousse und Steinpilz-Crumble.">Soffice di zucca e crumble ai porcini.</p>
         </figcaption>
       </figure>
       <figure class="plate reveal">
-        <div class="plate__img"><img src="assets/img/costata.jpg" alt="Costata di Fassona con l'osso e patate al forno" loading="lazy"></div>
+        <div class="plate__img"><img src="assets/img/costata.webp" alt="Costata di Fassona con l'osso e patate al forno" loading="lazy"></div>
         <figcaption>
           <h3 data-en="Fassona rib steak" data-de="Fassona-Kotelett">Costata di Fassona</h3>
           <p data-en="Some traditions never grow old: they simply find new ways to surprise." data-de="Manche Traditionen altern nicht, sie finden einfach neue Wege zu überraschen.">Certe tradizioni non invecchiano, semplicemente trovano nuovi modi per sorprendere.</p>
         </figcaption>
       </figure>
       <figure class="plate reveal">
-        <div class="plate__img"><img src="assets/img/burger.jpg" alt="Hamburger di Fassona servito in sala" loading="lazy"></div>
+        <div class="plate__img"><img src="assets/img/burger.webp" srcset="assets/img/burger-800.webp 800w, assets/img/burger.webp 1290w" sizes="(max-width: 900px) 100vw, 50vw" alt="Hamburger di Fassona servito in sala" loading="lazy"></div>
         <figcaption>
           <h3 data-en="Fassona burger" data-de="Fassona-Burger">L’hamburger di Fassona</h3>
           <p data-en="A burger, yes. But with our story as butchers inside it, well-chosen Fassona, and the idea that even simple things can become special." data-de="Ein Burger, ja. Aber mit unserer Geschichte als Metzger, gut ausgewähltem Fassona-Rind und der Idee, dass auch einfache Dinge etwas Besonderes werden können.">Un hamburger, sì. Ma con dentro la nostra storia da macellai, la Fassona scelta bene e l’idea che anche le cose semplici possano diventare speciali.</p>
@@ -239,7 +247,7 @@
 <section class="green" id="non-solo">
   <div class="wrap green__grid">
     <figure class="green__img reveal">
-      <img src="assets/img/fiori-zucca.jpg" alt="Fiori di zucca fritti su crema, uno dei fuori menù" loading="lazy">
+      <img src="assets/img/fiori-zucca.webp" srcset="assets/img/fiori-zucca-800.webp 800w, assets/img/fiori-zucca.webp 965w" sizes="(max-width: 900px) 100vw, 50vw" alt="Fiori di zucca fritti su crema, uno dei fuori menù" loading="lazy">
     </figure>
     <div class="green__text reveal">
       <p class="eyebrow" data-en="Specials &amp; vegetarian" data-de="Tagesgerichte &amp; vegetarisch">Fuori menù &amp; vegetariano</p>
@@ -261,8 +269,8 @@
       <a href="tel:+393471107745" class="btn btn--light" data-en="Call us for information" data-de="Rufen Sie uns an">Chiamaci per informazioni</a>
     </div>
     <div class="events__imgs reveal">
-      <img class="events__img events__img--a" src="assets/img/salumi.jpg" alt="Tagliere di salumi e formaggi" loading="lazy">
-      <img class="events__img events__img--b" src="assets/img/cortile-2.jpg" alt="Un calice di vino bianco versato al tavolo" loading="lazy">
+      <img class="events__img events__img--a" src="assets/img/salumi.webp" alt="Tagliere di salumi e formaggi" loading="lazy">
+      <img class="events__img events__img--b" src="assets/img/cortile-2.webp" alt="Un calice di vino bianco versato al tavolo" loading="lazy">
     </div>
   </div>
 </section>
@@ -278,12 +286,12 @@
       </a>
     </header>
     <div class="ig__grid">
-      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/ravioli.jpg" alt="Ravioli con nocciole" loading="lazy"></a>
-      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/dolce-fragola.jpg" alt="Dolce alla fragola" loading="lazy"></a>
-      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/ig-prosciutto.jpg" alt="Prosciutto e melone in osmosi" loading="lazy"></a>
-      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/paccheri.jpg" alt="Paccheri con cialda di Parmigiano" loading="lazy"></a>
-      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/dolce-cioccolato.jpg" alt="Dolce al cioccolato" loading="lazy"></a>
-      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/zuppa.jpg" alt="Zuppa in cocotte con un calice di rosso" loading="lazy"></a>
+      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/ravioli.webp" alt="Ravioli con nocciole" loading="lazy"></a>
+      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/dolce-fragola.webp" alt="Dolce alla fragola" loading="lazy"></a>
+      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/ig-prosciutto.webp" alt="Prosciutto e melone in osmosi" loading="lazy"></a>
+      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/paccheri.webp" alt="Paccheri con cialda di Parmigiano" loading="lazy"></a>
+      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/dolce-cioccolato.webp" alt="Dolce al cioccolato" loading="lazy"></a>
+      <a class="ig__tile reveal" href="https://www.instagram.com/bistro_lurati/" target="_blank" rel="noopener"><img src="assets/img/zuppa.webp" alt="Zuppa in cocotte con un calice di rosso" loading="lazy"></a>
     </div>
   </div>
 </section>
