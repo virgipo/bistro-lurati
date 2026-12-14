@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prenota un tavolo · Bistró Lurati, Porlezza</title>
+  <meta name="description" content="Prenota online il tuo tavolo al Bistró Lurati di Porlezza: scegli giorno, orario e numero di persone e ricevi subito la conferma via email.">
+  <meta name="theme-color" content="#0e1a33">
+  <link rel="canonical" href="https://bistrolurati.com/prenota.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prenota un tavolo · Bistró Lurati">
+  <meta property="og:description" content="Scegli giorno, orario e persone: conferma immediata via email.">
+  <meta property="og:image" content="https://bistrolurati.com/assets/img/hero.jpg">
+  <meta property="og:url" content="https://bistrolurati.com/prenota.html">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/legal.css">
+  <link rel="stylesheet" href="css/prenota.css">
+</head>
+<body class="bk-page">
+
+<header class="legal-top">
+  <div class="legal-top__inner">
+    <a href="./" class="wordmark wordmark--footer"><span class="wordmark__line">Bistr<span class="o-dot">Ó</span> Lurati</span><span class="wordmark__tag">Macellai dal 1927</span></a>
+    <div class="bk-top-right">
+      <div class="bk-lang" role="group" aria-label="Lingua">
+        <button type="button" data-lang="it">IT</button><span>|</span><button type="button" data-lang="en">EN</button><span>|</span><button type="button" data-lang="de">DE</button>
+      </div>
+      <a href="./" class="back" data-t="back">← Torna al sito</a>
+    </div>
+  </div>
+</header>
+
+<main class="bk" id="main">
+  <h1 class="bk__title" data-t="title">Prenota un tavolo</h1>
+  <p class="bk__lead" data-t="lead">Scegli quante persone, il giorno e l'orario: riceverai subito la conferma via email.</p>
+
+  <!-- Messaggio di stato generale (caricamento, errori) -->
+  <div class="bk-status" id="bk-status" role="status" aria-live="polite"></div>
+
+  <!-- Prenotazione -->
+  <form class="bk-form" id="bk-form" novalidate hidden>
+    <section class="bk-step" id="step-persone">
+      <h2 class="bk-step__h"><span>1</span> <span data-t="s1">Quante persone?</span></h2>
+      <div class="bk-chips" id="bk-persone"></div>
+      <p class="bk-hint"><span data-t="more">Siete di più?</span> <a href="tel:+393471107745" data-t="callUs">Chiamaci al +39 347 110 7745</a></p>
+    </section>
+
+    <section class="bk-step" id="step-data">
+      <h2 class="bk-step__h"><span>2</span> <span data-t="s2">Quale giorno?</span></h2>
+      <div class="bk-cal" id="bk-cal">
+        <div class="bk-cal__head">
+          <button type="button" class="bk-cal__nav" id="cal-prev" aria-label="Mese precedente">‹</button>
+          <div class="bk-cal__month" id="cal-month" aria-live="polite"></div>
+          <button type="button" class="bk-cal__nav" id="cal-next" aria-label="Mese successivo">›</button>
+        </div>
+        <div class="bk-cal__grid" id="cal-grid"></div>
+      </div>
+    </section>
+
+    <section class="bk-step" id="step-ora">
+      <h2 class="bk-step__h"><span>3</span> <span data-t="s3">A che ora?</span></h2>
+      <div id="bk-orari"><p class="bk-hint" data-t="pickDay">Scegli prima il giorno.</p></div>
+    </section>
+
+    <section class="bk-step" id="step-dati">
+      <h2 class="bk-step__h"><span>4</span> <span data-t="s4">I tuoi dati</span></h2>
+      <div class="bk-fields">
+        <label class="bk-field"><span data-t="name">Nome e cognome</span>
+          <input type="text" name="nome" autocomplete="name" required maxlength="80"></label>
+        <label class="bk-field"><span data-t="phone">Telefono</span>
+          <input type="tel" name="telefono" autocomplete="tel" required maxlength="30" placeholder="+39 …"></label>
+        <label class="bk-field bk-field--wide"><span data-t="email">Email (per la conferma)</span>
+          <input type="email" name="email" autocomplete="email" required maxlength="120"></label>
+        <label class="bk-field bk-field--wide"><span data-t="notes">Note (allergie, seggiolone, occasioni speciali…) – facoltativo</span>
+          <textarea name="note" rows="3" maxlength="500"></textarea></label>
+        <label class="bk-hp" aria-hidden="true">Sito web <input type="text" name="sito_web" tabindex="-1" autocomplete="off"></label>
+        <label class="bk-check bk-field--wide"><input type="checkbox" name="privacy" required>
+          <span><span data-t="privacy">Ho letto la</span> <a href="privacy.html" target="_blank" data-t="privacyLink">privacy policy</a> <span data-t="privacy2">e accetto che i miei dati siano usati per gestire la prenotazione.</span></span></label>
+      </div>
+    </section>
+
+    <div class="bk-summary" id="bk-summary" aria-live="polite"></div>
+    <div class="bk-error" id="bk-error" role="alert"></div>
+    <button type="submit" class="btn bk-submit" id="bk-submit" data-t="confirm">Conferma la prenotazione</button>
+  </form>
+
+  <!-- Prenotazione riuscita -->
+  <section class="bk-done" id="bk-done" hidden>
+    <div class="bk-done__icon" aria-hidden="true">✓</div>
+    <h2 data-t="doneTitle">Prenotazione confermata</h2>
+    <p class="bk-done__details" id="bk-done-details"></p>
+    <p data-t="doneMail">Ti abbiamo inviato un'email con i dettagli e il link per annullare. Se non la trovi, controlla nello spam.</p>
+    <div class="bk-done__actions">
+      <a class="btn btn--ghost-dark" id="bk-ics" download="bistro-lurati.ics" data-t="addCal">Aggiungi al calendario</a>
+      <a class="btn" href="./" data-t="backHome">Torna al sito</a>
+    </div>
+  </section>
+
+  <!-- Annullamento (dal link nell'email) -->
+  <section class="bk-cancel" id="bk-cancel" hidden>
+    <h2 data-t="cancelTitle">Annulla la prenotazione</h2>
+    <p id="bk-cancel-text" data-t="cancelText">Vuoi davvero annullare la tua prenotazione?</p>
+    <div class="bk-error" id="bk-cancel-error" role="alert"></div>
+    <div class="bk-done__actions">
+      <button type="button" class="btn" id="bk-cancel-btn" data-t="cancelBtn">Sì, annulla</button>
+      <a class="btn btn--ghost-dark" href="./" data-t="keep">No, torna al sito</a>
+    </div>
+  </section>
+
+  <p class="bk-foot"><span data-t="foot">Preferisci parlare con noi?</span> <a href="tel:+393471107745">+39 347 110 7745</a> · <a href="mailto:bistrolurati@outlook.it">bistrolurati@outlook.it</a></p>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span class="wordmark wordmark--footer"><span class="wordmark__line">Bistr<span class="o-dot">Ó</span> Lurati</span><span class="wordmark__tag">Macellai dal 1927</span></span>
+    <p class="footer__small">Via Giuseppe Garibaldi 10 · 22018 Porlezza (CO) · <a href="tel:+393471107745">+39 347 110 7745</a><br>SLURP S.n.c. di Lurati e Pedrazzini · P. IVA IT03633600139<br><a href="privacy.html">Privacy policy</a> · <a href="cookie.html">Cookie policy</a></p>
+  </div>
+</footer>
+
+<script src="js/prenota-config.js"></script>
+<script src="js/prenota.js"></script>
+</body>
+</html>

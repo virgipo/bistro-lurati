@@ -1,0 +1,80 @@
+/* Pagina di prenotazione */
+.bk-page { background: var(--cream); }
+.bk-top-right { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.bk-lang { display: flex; align-items: center; gap: 6px; font-family: var(--brand); font-size: .72rem; letter-spacing: .16em; color: rgba(241,232,216,.5); }
+.bk-lang button { background: none; border: 0; color: rgba(241,232,216,.7); font: inherit; letter-spacing: inherit; cursor: pointer; padding: 6px 2px; }
+.bk-lang button.is-active { color: var(--cream); border-bottom: 1px solid var(--bronze-2); }
+
+.bk { max-width: 820px; margin: 0 auto; padding: clamp(40px, 7vw, 80px) var(--gutter) 70px; }
+.bk__title { font-family: var(--display); font-weight: 300; text-transform: uppercase; letter-spacing: .06em; font-size: clamp(2rem, 5vw, 3rem); color: var(--navy); margin: 0 0 10px; }
+.bk__lead { color: var(--muted); margin: 0 0 34px; font-size: 1.04rem; }
+
+.bk-status p { margin: 0 0 24px; padding: 16px 18px; background: #fff; border-left: 3px solid var(--bronze); }
+.bk-status--warn p { border-left-color: #a2462f; }
+.bk-status--loading p { color: var(--muted); }
+.bk-status a { color: var(--navy); }
+
+.bk-step { padding: 26px 0; border-top: 1px solid var(--line); }
+.bk-step__h { display: flex; align-items: center; gap: 12px; font-size: 1.05rem; letter-spacing: .1em; margin: 0 0 18px; color: var(--navy); }
+.bk-step__h > span:first-child { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: var(--cream); font-family: var(--brand); font-size: .78rem; letter-spacing: 0; }
+.bk-hint { color: var(--muted); font-size: .95rem; margin: 14px 0 0; }
+.bk-hint a { color: var(--navy); }
+
+.bk-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.bk-chip { min-width: 52px; height: 48px; padding: 0 14px; border: 1px solid var(--line); background: #fff; color: var(--navy); font-family: var(--brand); font-size: .95rem; letter-spacing: .06em; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+.bk-chip:hover:not(:disabled) { border-color: var(--navy); }
+.bk-chip.is-on { background: var(--navy); border-color: var(--navy); color: var(--cream); }
+.bk-chip:disabled { opacity: .35; cursor: not-allowed; text-decoration: line-through; }
+.bk-chip--time { min-width: 76px; }
+.bk-chip:focus-visible, .bk-day:focus-visible, .bk-cal__nav:focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
+
+.bk-cal { background: #fff; border: 1px solid var(--line); padding: 16px; max-width: 420px; }
+.bk-cal__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.bk-cal__month { font-family: var(--brand); text-transform: uppercase; letter-spacing: .18em; font-size: .82rem; color: var(--navy); }
+.bk-cal__nav { width: 40px; height: 40px; border: 1px solid var(--line); background: #fff; font-size: 1.3rem; color: var(--navy); cursor: pointer; }
+.bk-cal__nav:disabled { opacity: .3; cursor: default; }
+.bk-cal__grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.bk-cal__wd { text-align: center; font-family: var(--brand); font-size: .66rem; letter-spacing: .12em; color: var(--muted); padding: 6px 0; }
+.bk-day { aspect-ratio: 1; border: 0; background: var(--cream); color: var(--navy); font-size: .95rem; cursor: pointer; border-radius: 2px; }
+.bk-day:hover:not(:disabled) { background: var(--sand); }
+.bk-day:disabled { background: transparent; color: #b9b1a4; cursor: default; }
+.bk-day.is-full { text-decoration: line-through; }
+.bk-day.is-on { background: var(--navy); color: var(--cream); }
+
+.bk-turno + .bk-turno { margin-top: 20px; }
+.bk-turno h3 { font-family: var(--brand); font-weight: 400; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--bronze); margin: 0 0 10px; }
+
+.bk-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; }
+.bk-field { display: flex; flex-direction: column; gap: 6px; font-size: .9rem; color: var(--muted); }
+.bk-field--wide { grid-column: 1 / -1; }
+.bk-field input, .bk-field textarea { font: inherit; font-size: 1rem; color: var(--navy); background: #fff; border: 1px solid var(--line); padding: 12px 14px; border-radius: 0; }
+.bk-field input:focus, .bk-field textarea:focus { outline: none; border-color: var(--navy); }
+.bk-check { display: flex; gap: 12px; align-items: flex-start; font-size: .92rem; color: var(--muted); }
+.bk-check input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--navy); }
+.bk-check a { color: var(--navy); }
+.bk-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.bk-summary { margin: 26px 0 10px; padding: 16px 18px; background: #fff; border: 1px solid var(--line); color: var(--navy); }
+.bk-error { color: #a2462f; min-height: 1.4em; margin: 8px 0 14px; font-size: .95rem; }
+.bk-submit { width: 100%; }
+.bk-submit:disabled { opacity: .7; cursor: wait; }
+
+.bk-done, .bk-cancel { text-align: center; padding: 30px 0 10px; }
+.bk-done h2, .bk-cancel h2 { color: var(--navy); margin: 10px 0 16px; }
+.bk-done__icon { width: 64px; height: 64px; margin: 0 auto; border-radius: 50%; background: var(--navy); color: var(--cream); display: grid; place-items: center; font-size: 1.8rem; }
+.bk-done__details { font-size: 1.15rem; color: var(--navy); }
+.bk-done p { color: var(--muted); }
+.bk-done__actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+.btn--ghost-dark { background: transparent; color: var(--navy); border-color: var(--navy); }
+.btn--ghost-dark:hover { background: var(--navy); color: var(--cream); border-color: var(--navy); }
+
+.bk-foot { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; text-align: center; }
+.bk-foot a { color: var(--navy); }
+
+@media (max-width: 600px) {
+  .bk-fields { grid-template-columns: 1fr; }
+  .bk-cal { max-width: none; padding: 12px; }
+  .bk-chip { min-width: 46px; height: 46px; }
+  .bk-top-right { gap: 14px; }
+}
+.bk-done h2, .bk-cancel h2 { font-size: clamp(1.6rem, 4.2vw, 2.3rem); }
